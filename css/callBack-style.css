@@ -1,0 +1,39 @@
+.container
+{
+    min-width: 800px;
+    min-height: 500px;
+    background-image: url("../картинки/об\ отеле11.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0 auto;
+    padding-top: 100px;
+    padding-left: 210px;
+}
+
+.form-p
+{
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: black;
+}
+
+.form-label
+{
+    display: inline-block;
+    width: 150px;
+}
+
+.form-submit
+{
+    font-size: 20px;
+    /* border: 2px solid black; */
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+}
+
+.form-submit:hover
+{
+    transition-duration: 0.7s;
+    background-color: #012d3c;
+}

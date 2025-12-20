@@ -6,6 +6,7 @@
     <title>Отель "Белый нефрит"</title>
     <link rel="stylesheet" href="./css/normalize.css">
     <link rel="stylesheet" href="./css/index-style.css">
+    
 </head>
 <body class="body">
     <div class="body-container">
@@ -16,14 +17,15 @@
                     <nav class="header-nav-link">
                         <a href="#about-hotel" class="header-link">Об отеле</a>
                         <a href="#numbers" class="header-link">Номера</a>
-                        <a href="#" class="header-link">Спецпредложения</a>
-                        <a href="#" class="header-link">Услуги</a>
-                        <a href="#" class="header-link">Контакты</a>
-                        <a href="#" class="header-link">Отзывы</a>
+                        <a href="#offers" class="header-link">Спецпредложения</a>
+                        <a href="#survice" class="header-link">Услуги</a>
+                        <a href="#contacts" class="header-link">Контакты</a>
+                        <!-- <a href="#" class="header-link">Отзывы</a> -->
                     </nav>
                     <nav class="header-nav-btn">
-                        <button class="header-btn">Забронировать</button>
-                        <button class="header-btn">Обратный звонок</button>  <!-- <a href="#" class="header-link">k</a>  -->
+                        <button class="header-btn" id="btnBook">Забронировать</button>
+                        <button class="header-btn" id="btnCall">Обратный звонок</button>  
+                        <script src="./js/btn.js"></script>
                     </nav>
                 </div>
             </div>
@@ -120,199 +122,456 @@
                 <section class="section-numbers" id="numbers">
                     <div class="section-container-numbers">
                         <h1 class="head-numbers head">Номера</h1>
-                        <ul class="numbers-ul">
-                            <li class="numbers-li">
-                                <img src="./картинки/номерСтандарт1.webp" alt="Номер" class="numbers-head-img">
-                                <div class="numbers-li-container">
-                                    <h2 class="numbers-li-head">Стандарт с большой кроватью</h2>
-                                    <ul class="numbers-descr-elements-ul">
-                                        <li class="numbers-descr-elements-li">23 м<sup>2</sup></li>
-                                        <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 2</li>
-                                        <li class="numbers-descr-elements-li">Комнат: 1</li>
-                                    </ul>
-                                    <ul class="numbers-descr-text-ul">
-                                        <li class="numbers-descr-text-li">Одна двуспальная кровать</li>
-                                        <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
-                                        <li class="numbers-descr-text-li">Телевизор и спутниковое TV</li>
-                                        <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
-                                        <li class="numbers-descr-text-li">Гардеробная, письменный стол, барный стул</li>
-                                        <li class="numbers-descr-text-li">Мини-холодильник, чайник</li>
-                                        <li class="numbers-descr-text-li">Чайная станция</li>
-                                        <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
-                                        <li class="numbers-descr-text-li">Мыло, гель/шампунь в дозаторе</li>
-                                    </ul>
-                                    <a href="#" class="numbers-li-link">Подробнее</a>
-                                </div>
-                            </li>
-                            <li class="numbers-li">
-                                <img src="./картинки/СтандартКровати1.webp" alt="Номер" class="numbers-head-img">
-                                <div class="numbers-li-container">
-                                    <h2 class="numbers-li-head">Стандарт с двумя раздельными кроватями</h2>
-                                    <ul class="numbers-descr-elements-ul">
-                                        <li class="numbers-descr-elements-li">23 м<sup>2</sup></li>
-                                        <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 2</li>
-                                        <li class="numbers-descr-elements-li">Комнат: 1</li>
-                                    </ul>
-                                    <ul class="numbers-descr-text-ul">
-                                        <li class="numbers-descr-text-li">Две односпальные кровати</li>
-                                        <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
-                                        <li class="numbers-descr-text-li">Телевизор и спутниковое TV</li>
-                                        <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
-                                        <li class="numbers-descr-text-li">Гардеробная, письменный стол, барный стул</li>
-                                        <li class="numbers-descr-text-li">Мини-холодильник, чайник</li>
-                                        <li class="numbers-descr-text-li">Чайная станция</li>
-                                        <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
-                                        <li class="numbers-descr-text-li">Мыло, гель/шампунь в дозаторе</li>
-                                    </ul>
-                                    <a href="#" class="numbers-li-link">Подробнее</a>
-                                </div>
-                            </li>
-                            <li class="numbers-li">
-                                <img src="./картинки/Стандарт3-местный1.webp" alt="Номер" class="numbers-head-img">
-                                <div class="numbers-li-container">
-                                    <h2 class="numbers-li-head">Стандарт 3-местный с двухъярусной кроватью</h2>
-                                    <ul class="numbers-descr-elements-ul">
-                                        <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
-                                        <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 3</li>
-                                        <li class="numbers-descr-elements-li">Комнат: 1</li>
-                                    </ul>
-                                    <ul class="numbers-descr-text-ul">
-                                        <li class="numbers-descr-text-li">Одна односпальная и одна двухъярусная кровать</li>
-                                        <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
-                                        <li class="numbers-descr-text-li">Телевизор и спутниковое TV</li>
-                                        <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
-                                        <li class="numbers-descr-text-li">Гардеробная, письменный стол, барный стул</li>
-                                        <li class="numbers-descr-text-li">Мини-холодильник, чайник</li>
-                                        <li class="numbers-descr-text-li">Чайная станция</li>
-                                        <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
-                                        <li class="numbers-descr-text-li">Мыло, гель/шампунь в дозаторе</li>
-                                    </ul>
-                                    <a href="#" class="numbers-li-link">Подробнее</a>
-                                </div>
-                            </li>                            
-                            <li class="numbers-li">
-                                <img src="./картинки/Стандарт4-местный1.webp" alt="Номер" class="numbers-head-img">
-                                <div class="numbers-li-container">
-                                    <h2 class="numbers-li-head">Стандарт 4-местный с двухъярусной кроватьтю</h2>
-                                    <ul class="numbers-descr-elements-ul">
-                                        <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
-                                        <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 4</li>
-                                        <li class="numbers-descr-elements-li">Комнат: 1</li>
-                                    </ul>
-                                    <ul class="numbers-descr-text-ul">
-                                        <li class="numbers-descr-text-li">Одна двуспальная и одна двухъярусная кровать</li>
-                                        <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
-                                        <li class="numbers-descr-text-li">Телевизор и спутниковое TV</li>
-                                        <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
-                                        <li class="numbers-descr-text-li">Гардеробная, письменный стол, барный стул</li>
-                                        <li class="numbers-descr-text-li">Мини-холодильник, чайник</li>
-                                        <li class="numbers-descr-text-li">Чайная станция</li>
-                                        <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
-                                        <li class="numbers-descr-text-li">Мыло, гель/шампунь в дозаторе</li>
-                                    </ul>
-                                    <a href="#" class="numbers-li-link">Подробнее</a>
-                                </div>
-                            </li>    
-                            <li class="numbers-li">
-                                <img src="./картинки/Студия1.webp" alt="Номер" class="numbers-head-img">
-                                <div class="numbers-li-container">
-                                    <h2 class="numbers-li-head">Студия</h2>
-                                    <ul class="numbers-descr-elements-ul">
-                                        <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
-                                        <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 3</li>
-                                        <li class="numbers-descr-elements-li">Комнат: 1</li>
-                                    </ul>
-                                    <ul class="numbers-descr-text-ul">
-                                        <li class="numbers-descr-text-li">Одна двуспальная и одна односпальная кровать</li>
-                                        <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
-                                        <li class="numbers-descr-text-li">Телевизор и спутниковое TV</li>
-                                        <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
-                                        <li class="numbers-descr-text-li">Гардеробная, письменный стол, барный стул</li>
-                                        <li class="numbers-descr-text-li">Мини-холодильник, чайник</li>
-                                        <li class="numbers-descr-text-li">Чайная станция</li>
-                                        <li class="numbers-descr-text-li">Набор посуды на 3 персоны</li>
-                                        <li class="numbers-descr-text-li">Кухонный гарнитур без варочной панели</li>
-                                        <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
-                                        <li class="numbers-descr-text-li">Мыло, гель/шампунь в дозаторе</li>
-                                    </ul>
-                                    <a href="#" class="numbers-li-link">Подробнее</a>
-                                </div>
-                            </li>                        
-                            <li class="numbers-li">
-                                <img src="./картинки/люкс1.webp" alt="Номер" class="numbers-head-img">
-                                <div class="numbers-li-container">
-                                    <h2 class="numbers-li-head">Люкс</h2>
-                                    <ul class="numbers-descr-elements-ul">
-                                        <li class="numbers-descr-elements-li">48 м<sup>2</sup></li>
-                                        <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 4</li>
-                                        <li class="numbers-descr-elements-li">Комнат: 2</li>
-                                    </ul>
-                                    <ul class="numbers-descr-text-ul">
-                                        <li class="numbers-descr-text-li">Одна двуспальная или две односпальные кровати, диван-кровать</li>
-                                        <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
-                                        <li class="numbers-descr-text-li">Телевизор и спутниковое TV</li>
-                                        <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
-                                        <li class="numbers-descr-text-li">Гардеробная, обеденный и журнальный стол, барные стулья, кресла</li>
-                                        <li class="numbers-descr-text-li">Мини-холодильник, чайник</li>
-                                        <li class="numbers-descr-text-li">Чайная станция</li>
-                                        <li class="numbers-descr-text-li">Набор посуды на 4 персоны</li>
-                                        <li class="numbers-descr-text-li">Кухонный гарнитур без варочной панели</li>
-                                        <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
-                                        <li class="numbers-descr-text-li">Мыло, гель для душа, шампунь</li>
-                                    </ul>
-                                    <a href="#" class="numbers-li-link">Подробнее</a>
-                                </div>
-                            </li>
-                            <li class="numbers-li">
-                                <img src="./картинки/президентЛюкс1.webp" alt="Номер" class="numbers-head-img">
-                                <div class="numbers-li-container">
-                                    <h2 class="numbers-li-head">Президентский люкс</h2>
-                                    <ul class="numbers-descr-elements-ul">
-                                        <li class="numbers-descr-elements-li">142 м<sup>2</sup></li>
-                                        <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 4</li>
-                                        <li class="numbers-descr-elements-li">Комнат: 4</li>
-                                    </ul>
-                                    <ul class="numbers-descr-text-ul">
-                                        <li class="numbers-descr-text-li">Две двуспальные кровати, диван</li>
-                                        <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
-                                        <li class="numbers-descr-text-li">4 телевизора и спутниковое TV</li>
-                                        <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
-                                        <li class="numbers-descr-text-li">Гардеробная, обеденный и журнальный стол, барные стулья, кресла</li>
-                                        <li class="numbers-descr-text-li">Кухонный модуль (холодильник, чайник, обеденный стол, набор посуды на 4 персоны)</li>
-                                        <li class="numbers-descr-text-li">Чайная станция</li>
-                                        <li class="numbers-descr-text-li">Набор посуды на 4 персоны</li>
-                                        <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
-                                        <li class="numbers-descr-text-li">Мыло, гель для душа, шампунь</li>
-                                    </ul>
-                                    <a href="#" class="numbers-li-link">Подробнее</a>
-                                </div>
-                            </li>
-                            <!-- <li class="numbers-li">
-                                <img src="" alt="Номер" class="numbers-head-img">
-                                <h2 class="numbers-li-head"></h2>
-                                <ul class="numbers-descr-elements-ul">
-                                    <li class="numbers-descr-elements-li">м<sup>2</sup></li>
-                                    <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x2</li>
-                                    <li class="numbers-descr-elements-li">Комнат: 1</li>
+                        <div class="numbers-slider-container">
+                            <div class="numbers-slider">
+                                <ul class="numbers-ul numbers-slides">
+                                    <li class="numbers-li numbers-slide">
+                                        <img src="./картинки/номерСтандарт1.webp" alt="Номер" class="numbers-head-img">
+                                        <div class="numbers-li-container">
+                                            <div>
+                                                <h2 class="numbers-li-head">Стандарт с большой кроватью</h2>
+                                                <ul class="numbers-descr-elements-ul">
+                                                    <li class="numbers-descr-elements-li">23 м<sup>2</sup></li>
+                                                    <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 2</li>
+                                                    <li class="numbers-descr-elements-li">Комнат: 1</li>
+                                                </ul>
+                                                <ul class="numbers-descr-text-ul">
+                                                    <li class="numbers-descr-text-li">Одна двуспальная кровать</li>
+                                                    <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
+                                                    <li class="numbers-descr-text-li">Телевизор и спутниковое TV</li>
+                                                    <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
+                                                    <li class="numbers-descr-text-li">Гардеробная, письменный стол, барный стул</li>
+                                                    <li class="numbers-descr-text-li">Мини-холодильник, чайник</li>
+                                                    <li class="numbers-descr-text-li">Чайная станция</li>
+                                                    <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
+                                                    <li class="numbers-descr-text-li">Мыло, гель/шампунь в дозаторе</li>
+                                                </ul>
+                                            </div>
+                                            <!-- <a href="#" class="numbers-li-link">Подробнее</a> -->
+                                        </div>
+                                    </li>
+                                    <li class="numbers-li numbers-slide">
+                                        <img src="./картинки/СтандартКровати1.webp" alt="Номер" class="numbers-head-img">
+                                        <div class="numbers-li-container">
+                                            <div>
+                                                <h2 class="numbers-li-head">Стандарт с двумя раздельными кроватями</h2>
+                                                <ul class="numbers-descr-elements-ul">
+                                                    <li class="numbers-descr-elements-li">23 м<sup>2</sup></li>
+                                                    <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 2</li>
+                                                    <li class="numbers-descr-elements-li">Комнат: 1</li>
+                                                </ul>
+                                                <ul class="numbers-descr-text-ul">
+                                                    <li class="numbers-descr-text-li">Две односпальные кровати</li>
+                                                    <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
+                                                    <li class="numbers-descr-text-li">Телевизор и спутниковое TV</li>
+                                                    <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
+                                                    <li class="numbers-descr-text-li">Гардеробная, письменный стол, барный стул</li>
+                                                    <li class="numbers-descr-text-li">Мини-холодильник, чайник</li>
+                                                    <li class="numbers-descr-text-li">Чайная станция</li>
+                                                    <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
+                                                    <li class="numbers-descr-text-li">Мыло, гель/шампунь в дозаторе</li>
+                                                </ul>
+                                            </div>
+                                            <!-- <a href="#" class="numbers-li-link">Подробнее</a> -->
+                                        </div>
+                                    </li>
+                                    <li class="numbers-li numbers-slide">
+                                        <img src="./картинки/Стандарт3-местный1.webp" alt="Номер" class="numbers-head-img">
+                                        <div class="numbers-li-container">
+                                            <div>
+                                                <h2 class="numbers-li-head">Стандарт 3-местный с двухъярусной кроватью</h2>
+                                                <ul class="numbers-descr-elements-ul">
+                                                    <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
+                                                    <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 3</li>
+                                                    <li class="numbers-descr-elements-li">Комнат: 1</li>
+                                                </ul>
+                                                <ul class="numbers-descr-text-ul">
+                                                    <li class="numbers-descr-text-li">Одна односпальная и одна двухъярусная кровать</li>
+                                                    <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
+                                                    <li class="numbers-descr-text-li">Телевизор и спутниковое TV</li>
+                                                    <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
+                                                    <li class="numbers-descr-text-li">Гардеробная, письменный стол, барный стул</li>
+                                                    <li class="numbers-descr-text-li">Мини-холодильник, чайник</li>
+                                                    <li class="numbers-descr-text-li">Чайная станция</li>
+                                                    <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
+                                                    <li class="numbers-descr-text-li">Мыло, гель/шампунь в дозаторе</li>
+                                                </ul>
+                                            </div>
+                                            <!-- <a href="#" class="numbers-li-link">Подробнее</a> -->
+                                        </div>
+                                    </li>                            
+                                    <li class="numbers-li numbers-slide">
+                                        <img src="./картинки/Стандарт4-местный1.webp" alt="Номер" class="numbers-head-img">
+                                        <div class="numbers-li-container">
+                                            <div>
+                                                <h2 class="numbers-li-head">Стандарт 4-местный с двухъярусной кроватьтю</h2>
+                                                <ul class="numbers-descr-elements-ul">
+                                                    <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
+                                                    <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 4</li>
+                                                    <li class="numbers-descr-elements-li">Комнат: 1</li>
+                                                </ul>
+                                                <ul class="numbers-descr-text-ul">
+                                                    <li class="numbers-descr-text-li">Одна двуспальная и одна двухъярусная кровать</li>
+                                                    <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
+                                                    <li class="numbers-descr-text-li">Телевизор и спутниковое TV</li>
+                                                    <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
+                                                    <li class="numbers-descr-text-li">Гардеробная, письменный стол, барный стул</li>
+                                                    <li class="numbers-descr-text-li">Мини-холодильник, чайник</li>
+                                                    <li class="numbers-descr-text-li">Чайная станция</li>
+                                                    <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
+                                                    <li class="numbers-descr-text-li">Мыло, гель/шампунь в дозаторе</li>
+                                                </ul>
+                                            </div>
+                                            <!-- <a href="#" class="numbers-li-link">Подробнее</a> -->
+                                        </div>
+                                    </li>    
+                                    <li class="numbers-li numbers-slide">
+                                        <img src="./картинки/Студия1.webp" alt="Номер" class="numbers-head-img">
+                                        <div class="numbers-li-container">
+                                            <div>
+                                                <h2 class="numbers-li-head">Студия</h2>
+                                                <ul class="numbers-descr-elements-ul">
+                                                    <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
+                                                    <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 3</li>
+                                                    <li class="numbers-descr-elements-li">Комнат: 1</li>
+                                                </ul>
+                                                <ul class="numbers-descr-text-ul">
+                                                    <li class="numbers-descr-text-li">Одна двуспальная и одна односпальная кровать</li>
+                                                    <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
+                                                    <li class="numbers-descr-text-li">Телевизор и спутниковое TV</li>
+                                                    <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
+                                                    <li class="numbers-descr-text-li">Гардеробная, письменный стол, барный стул</li>
+                                                    <li class="numbers-descr-text-li">Мини-холодильник, чайник</li>
+                                                    <li class="numbers-descr-text-li">Чайная станция</li>
+                                                    <li class="numbers-descr-text-li">Набор посуды на 3 персоны</li>
+                                                    <li class="numbers-descr-text-li">Кухонный гарнитур без варочной панели</li>
+                                                    <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
+                                                    <li class="numbers-descr-text-li">Мыло, гель/шампунь в дозаторе</li>
+                                                </ul>
+                                            </div>
+                                            <!-- <a href="#" class="numbers-li-link">Подробнее</a> -->
+                                        </div>
+                                    </li>                        
+                                    <li class="numbers-li numbers-slide">
+                                        <img src="./картинки/люкс1.webp" alt="Номер" class="numbers-head-img">
+                                        <div class="numbers-li-container">
+                                            <div>
+                                                <h2 class="numbers-li-head">Люкс</h2>
+                                                <ul class="numbers-descr-elements-ul">
+                                                    <li class="numbers-descr-elements-li">48 м<sup>2</sup></li>
+                                                    <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 4</li>
+                                                    <li class="numbers-descr-elements-li">Комнат: 2</li>
+                                                </ul>
+                                                <ul class="numbers-descr-text-ul">
+                                                    <li class="numbers-descr-text-li">Одна двуспальная или две односпальные кровати, диван-кровать</li>
+                                                    <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
+                                                    <li class="numbers-descr-text-li">Телевизор и спутниковое TV</li>
+                                                    <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
+                                                    <li class="numbers-descr-text-li">Гардеробная, обеденный и журнальный стол, барные стулья, кресла</li>
+                                                    <li class="numbers-descr-text-li">Мини-холодильник, чайник</li>
+                                                    <li class="numbers-descr-text-li">Чайная станция</li>
+                                                    <li class="numbers-descr-text-li">Набор посуды на 4 персоны</li>
+                                                    <li class="numbers-descr-text-li">Кухонный гарнитур без варочной панели</li>
+                                                    <!-- <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
+                                                    <li class="numbers-descr-text-li">Мыло, гель для душа, шампунь</li> -->
+                                                </ul>
+                                            </div>
+                                            <!-- <a href="#" class="numbers-li-link">Подробнее</a> -->
+                                        </div>
+                                    </li>
+                                    <li class="numbers-li numbers-slide">
+                                        <img src="./картинки/президентЛюкс1.webp" alt="Номер" class="numbers-head-img">
+                                        <div class="numbers-li-container">
+                                            <div>
+                                                <h2 class="numbers-li-head">Президентский люкс</h2>
+                                                <ul class="numbers-descr-elements-ul">
+                                                    <li class="numbers-descr-elements-li">142 м<sup>2</sup></li>
+                                                    <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 4</li>
+                                                    <li class="numbers-descr-elements-li">Комнат: 4</li>
+                                                </ul>
+                                                <ul class="numbers-descr-text-ul">
+                                                    <li class="numbers-descr-text-li">Две двуспальные кровати, диван</li>
+                                                    <li class="numbers-descr-text-li">Индивидуальная система климат-контроля</li>
+                                                    <li class="numbers-descr-text-li">4 телевизора и спутниковое TV</li>
+                                                    <li class="numbers-descr-text-li">Телефон, Wi-Fi</li>
+                                                    <li class="numbers-descr-text-li">Гардеробная, обеденный и журнальный стол, барные стулья, кресла</li>
+                                                    <li class="numbers-descr-text-li">Кухонный модуль (холодильник, чайник, обеденный стол, набор посуды на 4 персоны)</li>
+                                                    <li class="numbers-descr-text-li">Чайная станция</li>
+                                                    <li class="numbers-descr-text-li">Набор посуды на 4 персоны</li>
+                                                    <!-- <li class="numbers-descr-text-li">Фен, комплект полотенец</li>
+                                                    <li class="numbers-descr-text-li">Мыло, гель для душа, шампунь</li> -->
+                                                </ul>
+                                            </div>
+                                            <!-- <a href="#" class="numbers-li-link">Подробнее</a> -->
+                                        </div>
+                                    </li>  
                                 </ul>
-                                <ul class="numbers-descr-text-ul">
-                                    <li class="numbers-descr-text-li"></li>
-                                    <li class="numbers-descr-text-li"></li>
-                                    <li class="numbers-descr-text-li"></li>
-                                    <li class="numbers-descr-text-li"></li>
-                                    <li class="numbers-descr-text-li"></li>
-                                    <li class="numbers-descr-text-li"></li>
-                                    <li class="numbers-descr-text-li"></li>
-                                    <li class="numbers-descr-text-li"></li>
-                                    <li class="numbers-descr-text-li"></li>
-                                </ul>
-                                <a href="#">Подробнее</a>
-                            </li> -->
+                            </div>
+                            <button class="prev">&#10094;</button> <!-- Кнопка «Назад» -->
+                            <button class="next">&#10095;</button> <!-- Кнопка «Вперёд» -->
+                        </div>
+                    </div>     
+                </section>
+                <script src="./js/index-slider.js"></script>
+                <section class="section-offers" id="offers">
+                    <div class="offers-container">
+                        <h1 class="head-offers head">Спецпредложения</h1>
+                        <ul class="offers-ul">
+                            <li class="offers-li">
+                                <img class="offers-img" src="./картинки/спецпредложения1.webp" alt="спецпредложения">
+                                <div class="offers-text-container">
+                                    <h2 class="offers-text-header">Лучшая цена</h2>
+                                    <p class="offers-text-descr1">Скидка 30% при заезде сегодня.</p>
+                                    <p class="offers-text-descr2">Предложение может быть ограниченно на некоторые даты и/или категории номеров.</p>
+                                </div>
+                            </li>
+                            <li class="offers-li">
+                                <img class="offers-img" src="./картинки/спецпредложения2.webp" alt="спецпредложения">
+                                <div class="offers-text-container">
+                                    <h2 class="offers-text-header">Живи в моменте</h2>
+                                    <p class="offers-text-descr1">Скидка 20% при заезде в ближайшие 7 дней.</p>
+                                    <p class="offers-text-descr2">Предложение может быть ограниченно на некоторые даты и/или категории номеров.</p>
+                                </div>
+                            </li>
+                            <li class="offers-li">
+                                <img class="offers-img" src="./картинки/спецпредложения3.webp" alt="спецпредложения">
+                                <div class="offers-text-container">
+                                    <h2 class="offers-text-header">Раннее бронирование</h2>
+                                    <p class="offers-text-descr1">Скидка до 20% при бронировании за 30 ночей.</p>
+                                    <p class="offers-text-descr2">Предложение может быть ограниченно на некоторые даты и/или категории номеров.</p>
+                                </div>
+                            </li>
+                            <li class="offers-li">
+                                <img class="offers-img" src="./картинки/спецпредложения4.webp" alt="спецпредложения">
+                                <div class="offers-text-container">
+                                    <h2 class="offers-text-header">Живи дольше - плати меньше</h2>
+                                    <p class="offers-text-descr1">Скидка 15% при бронировании от 5 ночей проживания.</p>
+                                    <p class="offers-text-descr2">Предложение может быть ограниченно на некоторые даты и/или категории номеров.</p>
+                                </div>
+                            </li>
+                            <li class="offers-li">
+                                <img class="offers-img" src="./картинки/спецпредложения5.webp" alt="спецпредложения">
+                                <div class="offers-text-container">
+                                    <h2 class="offers-text-header">Для самых решительных</h2>
+                                    <p class="offers-text-descr1">Скидка 10% на проживание.</p>
+                                    <p class="offers-text-descr2">Предложение может быть ограниченно на некоторые даты и/или категории номеров.</p>
+                                </div>
+                            </li>
+                            <li class="offers-li">
+                                <img class="offers-img" src="./картинки/спецпредложения6.webp" alt="спецпредложения">
+                                <div class="offers-text-container">
+                                    <h2 class="offers-text-header">Скидка на билет в парк-аттракционов</h2>
+                                    <p class="offers-text-descr1">Гости Белого нефрита могут приобрести билеты в парк аттракционов Нефритовый парк» со скидкой 500₽ в отеле через Фирменный магазин «Нефрит».</p>
+                                </div>
+                            </li>
                         </ul>
-                    </div>                    
+                    </div>
+                </section>
+                <section class="section-survice" id="survice">
+                    <div class="survice-container">
+                        <h1 class="head-survice head">Услуги</h1>
+                        <ul class="survice-ul">
+                            <li class="survice-li">
+                                <button class="survice-btn" id="smart-tourism">Умный туризм</button>
+                            </li>
+                            <li class="survice-li">
+                                <button class="survice-btn" id="cafe">Рестораны и кафе</button>
+                            </li>
+                            <li class="survice-li">
+                                <button class="survice-btn" id="gim">Спортивный зал</button>
+                            </li>
+                            <li class="survice-li">
+                                <button class="survice-btn" id="children">Игровой зал для детей</button>
+                            </li>                            
+                            <li class="survice-li">
+                                <button class="survice-btn" id="pet">PET-FRIENDLY</button>
+                            </li>
+                            <li class="survice-li">
+                                <button class="survice-btn" id="car">Трансфер</button>
+                            </li>
+                        </ul>
+                       
+                        <section class="survice-smart-tourism survice-container-descr" id="smart-tourism-content">
+                            <img class="survice-img" src="./картинки/survice1.webp" alt="умный туризм">
+                            <div>
+                                <p class="smart-tourism-p smart-tourism-text">
+                                Умный Туризм – это уникальный проект, целью которого является знакомство жителей и гостей федеральной 
+                                территории Сириус с образовательной инфраструктурой, научной и образовательной деятельностью, проведение 
+                                концертов классической музыки и спортивных мероприятий федеральной территории.
+                                </p>
+                                <div class="smart-tourism-container-lists smart-tourism-text">                                    
+                                    <ul class="smart-tourism-ul">
+                                        <li><h5 class="smart-tourism-h">Умный Туризм – это:</h5></li>
+                                        <li>мастер-классы;</li>
+                                        <li>образовательные программы;</li>
+                                        <li>экскурсии;</li>
+                                        <li>спортивные соревнования.</li>
+                                    </ul>
+                                    
+                                    <ul class="smart-tourism-ul">
+                                        <li>
+                                            <h5 class="smart-tourism-h">Экскурсии:</h5>
+                                        </li>
+                                        <li>обзорная экскурсия по федеральной территории;</li>
+                                        <li>экскурсия по экспозиции космической техники;</li>
+                                        <li>обзорная экскурсия по научным и творческим лабораториям;</li>
+                                        <li>каникулярные программы;</li>
+                                        <li>древняя Фанагория.</li>
+                                    </ul>
+                                </div>                                
+                            </div>  
+                        </section>
+
+                        <section class="survice-cafe survice-container-descr" id="cafe-content">
+                            <img class="survice-img" src="./картинки/survice2.webp" alt="Рестораны">
+                            <div class="survice-container-text">
+                                <p>
+                                    Ресторан в отеле предлагает гостям завтраки, обеды и ужины в формате «шведский стол», 
+                                    в период низкой загрузки услуга предоставляется по «сет-меню». Стильное пространство с приятной 
+                                    атмосферой, вкусными блюдами и заботливыми профессиональными поварами. Большое внимание уделяется 
+                                    качеству продуктов и сервису.
+                                </p>
+                                <ul>
+                                    <li>Завтрак 7:00-11:00</li>
+                                    <li>Обед 13:00-15:00</li>
+                                    <li>Ужин 18:00-21:00</li>
+                                </ul>
+                            </div>
+                        </section>
+
+                        <section class="survice-gim survice-container-descr" id="gim-content">
+                            <img class="survice-img" src="./картинки/survice3.webp" alt="Спортивный зал">
+                            <div class="survice-container-text">
+                                <p>
+                                    Забота о здоровье и физической форме — важная часть комфортного отдыха. Поддерживайте себя в тонусе в 
+                                    нашем просторном спортивном зале, который оснащён самыми современными кардио- и силовыми тренажёрами, 
+                                    гантелями, ковриками для йоги и стрейчинга. Здесь вы сможете не только поддерживать себя в форме, но и 
+                                    укрепить здоровье, повысить выносливость и улучшить настроение.
+                                </p>                                
+                                <p>
+                                    Мы хотим помочь вам достичь желаемой физической формы, повысить свою выносливость и улучшить общую 
+                                    физическую подготовку. Наши квалифицированные тренеры разработали спортивные программы для мужчин и 
+                                    женщин, соответствующие вашим целям и потребностям. 
+                                </p>
+                                <p>
+                                    Зал работает с 8:00 до 22:00, что позволит вам заниматься в удобное для вас время. Посещение для гостей 
+                                    отеля бесплатно.
+                                </p>
+                            </div>
+                        </section>
+
+                        <section class="survice-container-descr survice-children" id="children-content">
+                            <img class="survice-img" src="./картинки/survice4.webp" alt="Игровой зал">
+                            <div class="survice-container-text survice-container-text-children">
+                                <p>
+                                    Игровой зал для детей ‒ это уникальное пространство, где юные посетители смогут весело и с пользой 
+                                    провести время. В зале есть развивающие модули, большой блочный конструктор, детская игровая кухня и 
+                                    электронный планшет для игр и рисования. Все игрушки, представленные здесь, безопасны и соответствуют 
+                                    стандартам качества.
+                                </p>
+                                <p>
+                                    Посещение бесплатно для всех гостей. Дети могут посещать игровой зал в сопровождении взрослых.
+                                </p>
+                                <p>
+                                    Режим работы: 08:00-22:00
+                                </p>
+                            </div>
+                        </section>
+
+                        <section class="survice-container-descr survice-pet" id="pet-content">
+                            <img class="survice-img" src="./картинки/survice5.webp" alt="Игровой зал">
+                            <div class="survice-container-text survice-container-text-pet">
+                                <p>
+                                    Хотите провести отпуск и не расставаться с любимым четвероногим другом? Отель Белый Нефрит готов 
+                                    принять хозяев с домашними животными весом до 7 кг.
+                                </p>
+                                <p>
+                                    Перед бронированием номера необходимо сообщить породу питомца администрации гостиницы.
+                                </p>
+                                <p>
+                                    Размещение с домашними животными разрешается только при наличии ветеринарного документа 
+                                    установленного образца, который содержит данные о самом животном и его владельце, а также сведения о 
+                                    проведении необходимых вакцинаций и о сделанных прививках (справка от ветеринарного врача).
+                                </p>
+                            </div>
+                        </section>
+
+                        <section class="survice-container-descr survice-car" id="car-content">
+                            <img class="survice-img" src="./картинки/survice6.webp" alt="Игровой зал">
+                            <div class="survice-container-text survice-container-text-car">
+                                <p>
+                                    Гости отеля могут воспользоваться услугами трансфера по городу, заказать встречу в аэропорту. 
+                                    Машины комфорт, бизнес-класс, представительский, минивены и автобусы. </p>
+                                <p class="car-p-margin">
+                                    Трансфер предоставляется при предварительном бронировании (при наличии свободных транспортных средств 
+                                    на момент бронирования), минимум за 40 мин. до подачи автомобиля.*
+                                </p>
+                                <p>
+                                    <a class="survice-car-link" href="./документы/трансфер.pdf" download="" target="_blank">Прайс-лист</a>
+                                </p>
+                            </div>
+                        </section>
+                    </div>
+
+                    <script src="./js/index-survice-open.js"></script>
                 </section>
             </div>
         </main>
+        <footer class="footer">
+            <div class="contacts-container">
+                <h1 class="head-contacts head">Контакты</h1>
+                <ul class="contacts-ul">
+                    <li class="contacts-li">
+                        <svg class="contacts-svg" width="28" height="29" viewBox="0 0 28 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0_8_767)">
+                        <path d="M13.9996 1.20264C7.98733 1.20264 2.72656 6.4293 2.72656 12.4026C2.72656 14.2693 3.54073 16.2604 4.22964 17.5671C4.22964 17.6293 4.29227 17.6915 4.29227 17.6915C11.1187 28.5182 13.1228 28.5182 13.9996 28.5182C15.3774 28.5182 16.8179 27.5849 20.2624 22.7315C22.0787 20.2426 23.6444 17.7537 23.707 17.6293C23.707 17.5671 23.7696 17.5049 23.7696 17.5049C24.4585 16.1982 25.2727 14.2071 25.2727 12.3404C25.2727 6.4293 20.0119 1.20264 13.9996 1.20264ZM22.1413 16.7582C22.1413 16.7582 15.8785 26.7137 13.9996 26.7137C12.1208 26.7137 5.85797 16.7582 5.85797 16.7582C5.23169 15.576 4.60541 13.896 4.60541 12.4026C4.60541 7.42486 8.98938 3.0693 13.9996 3.0693C19.0099 3.0693 23.3939 7.42486 23.3939 12.4026C23.3939 13.8337 22.7049 15.5137 22.1413 16.7582ZM13.9996 6.80264C11.244 6.80264 8.98938 9.04264 8.98938 11.7804C8.98938 14.5182 11.244 16.7582 13.9996 16.7582C16.7553 16.7582 19.0099 14.5182 19.0099 11.7804C19.0099 9.04264 16.7553 6.80264 13.9996 6.80264ZM13.9996 14.8915C12.246 14.8915 10.8682 13.5226 10.8682 11.7804C10.8682 10.0382 12.246 8.6693 13.9996 8.6693C15.7532 8.6693 17.131 10.0382 17.131 11.7804C17.131 13.5226 15.7532 14.8915 13.9996 14.8915Z" fill="white"/>
+                        </g>
+                        <defs>
+                        <clipPath id="clip0_8_767">
+                        <rect width="28" height="28" fill="white" transform="translate(0 0.850098)"/>
+                        </clipPath>
+                        </defs>
+                        </svg>
+                        <p class="contacts-li-text">Федеральная территория «Белый нефрит», Триумфальный проезд, 1</p>
+                    </li>
+                    <li class="contacts-li">
+                        <svg class="contacts-svg" width="28" height="29" viewBox="0 0 28 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0_8_770)">
+                        <path d="M14 28.0503C11.2311 28.0503 8.52431 27.2292 6.22202 25.6909C3.91973 24.1525 2.12532 21.966 1.06569 19.4079C0.00606595 16.8497 -0.271181 14.0348 0.269012 11.319C0.809205 8.6033 2.14258 6.10874 4.10051 4.1508C6.05845 2.19287 8.55301 0.859498 11.2687 0.319305C13.9845 -0.220888 16.7994 0.0563589 19.3576 1.11599C21.9157 2.17561 24.1022 3.97003 25.6406 6.27232C27.1789 8.5746 28 11.2814 28 14.0503C27.9959 17.7621 26.5195 21.3206 23.8949 23.9452C21.2703 26.5698 17.7118 28.0462 14 28.0503ZM14 1.14527C11.4476 1.14527 8.95258 1.90214 6.83036 3.32016C4.70814 4.73818 3.05407 6.75367 2.07732 9.11176C1.10056 11.4698 0.845002 14.0646 1.34294 16.5679C1.84089 19.0713 3.06997 21.3707 4.87477 23.1755C6.67957 24.9803 8.97903 26.2094 11.4824 26.7074C13.9857 27.2053 16.5805 26.9497 18.9385 25.973C21.2966 24.9962 23.3121 23.3422 24.7301 21.2199C26.1482 19.0977 26.905 16.6027 26.905 14.0503C26.9013 10.6288 25.5405 7.34854 23.1211 4.92918C20.7018 2.50983 17.4215 1.149 14 1.14527ZM15.6503 16.8769L15.4485 16.977C14.5835 17.3931 14.0939 17.3712 13.501 16.6141C12.8287 15.7572 12.2365 14.8403 11.7318 13.8751C11.1546 12.7692 11.3361 12.2624 12.3137 11.5053C13.7216 10.4103 13.842 9.31533 12.6813 7.94974C12.6329 7.89186 12.5828 7.83711 12.5249 7.7808C11.9884 7.23175 11.5457 7.14103 10.8402 7.44136C9.51844 7.9998 8.79107 9.20426 8.78794 10.8076C8.80683 11.1458 8.84495 11.4827 8.90213 11.8166C9.60786 14.8365 11.2504 17.556 13.5949 19.5862C14.1103 20.0213 14.6972 20.3637 15.3296 20.5982C16.581 21.0675 17.737 20.7953 18.7459 19.9084C19.1605 19.5439 19.3137 19.0747 19.1354 18.5772C18.5191 16.7783 17.5305 15.9321 15.6503 16.8769Z" fill="white"/>
+                        </g>
+                        <defs>
+                        <clipPath id="clip0_8_770">
+                        <rect width="28" height="28" fill="white" transform="translate(0 0.050293)"/>
+                        </clipPath>
+                        </defs>
+                        </svg>
+                        <div class="contacts-li-container">
+                            <p class="contacts-li-text">Reception:</p>
+                            <p class="contacts-li-text">8 862-243-3837</p>
+                            <p class="contacts-li-text">Стойка приема и размещения работает круглосуточно.</p>
+                        </div>
+                    </li>
+                    <li class="contacts-li">
+                        <svg class="contacts-svg" width="28" height="29" viewBox="0 0 28 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0_8_774)">
+                        <path d="M20.8045 8.36685H7.19554C6.91094 8.36685 6.638 8.47991 6.43676 8.68115C6.23552 8.88239 6.12246 9.15533 6.12246 9.43992V19.4605C6.12246 19.7451 6.23552 20.018 6.43676 20.2193C6.638 20.4205 6.91094 20.5336 7.19554 20.5336H20.8045C21.0891 20.5336 21.362 20.4205 21.5633 20.2193C21.7645 20.018 21.8776 19.7451 21.8776 19.4605V9.43992C21.8776 9.15533 21.7645 8.88239 21.5633 8.68115C21.362 8.47991 21.0891 8.36685 20.8045 8.36685ZM20.8045 18.7018L17.9419 15.8393C17.8415 15.7507 17.7118 15.7028 17.578 15.7048C17.4442 15.7068 17.316 15.7585 17.2183 15.85C17.1206 15.9414 17.0604 16.066 17.0496 16.1993C17.0388 16.3327 17.0781 16.4653 17.1598 16.5713L17.1879 16.5979L20.0505 19.4605H7.95889L10.8215 16.5979C10.9192 16.4967 10.9732 16.3612 10.972 16.2205C10.9707 16.0799 10.9143 15.9453 10.8148 15.8459C10.7154 15.7464 10.5808 15.69 10.4402 15.6887C10.2995 15.6875 10.164 15.7416 10.0628 15.8393L7.19554 18.7018V11.8191L13.6371 16.6683C13.7299 16.7383 13.843 16.7762 13.9593 16.7762C14.0756 16.7762 14.1887 16.7383 14.2816 16.6683L20.8045 11.8098V18.7018ZM20.8045 9.43992V10.4708L14 15.5671L7.19554 10.4708V9.43992H20.8045ZM14 28.4502C11.2311 28.4502 8.52431 27.6291 6.22202 26.0908C3.91973 24.5524 2.12532 22.3659 1.06569 19.8078C0.00606595 17.2496 -0.271181 14.4347 0.269012 11.7189C0.809205 9.0032 2.14258 6.50864 4.10051 4.55071C6.05845 2.59277 8.55301 1.2594 11.2687 0.719208C13.9845 0.179015 16.7994 0.456261 19.3576 1.51589C21.9157 2.57552 24.1022 4.36993 25.6406 6.67222C27.1789 8.97451 28 11.6813 28 14.4502C27.9959 18.162 26.5195 21.7205 23.8949 24.3451C21.2703 26.9697 17.7118 28.4461 14 28.4502ZM14 1.54517C11.4476 1.54517 8.95258 2.30204 6.83036 3.72006C4.70814 5.13809 3.05407 7.15358 2.07732 9.51166C1.10056 11.8697 0.845002 14.4645 1.34294 16.9678C1.84089 19.4712 3.06997 21.7706 4.87477 23.5754C6.67957 25.3802 8.97903 26.6093 11.4824 27.1073C13.9857 27.6052 16.5805 27.3496 18.9385 26.3729C21.2966 25.3961 23.3121 23.7421 24.7301 21.6199C26.1482 19.4976 26.905 17.0026 26.905 14.4502C26.9013 11.0287 25.5405 7.74844 23.1211 5.32908C20.7018 2.90973 17.4215 1.5489 14 1.54517Z" fill="white"/>
+                        </g>
+                        <defs>
+                        <clipPath id="clip0_8_774">
+                        <rect width="28" height="28" fill="white" transform="translate(0 0.450195)"/>
+                        </clipPath>
+                        </defs>
+                        </svg>
+                        <div class="contacts-li-container">
+                            <p class="contacts-li-text">Отдел бронирования:</p>
+                            <p class="contacts-li-text">8 800-350-4400  (звонок бесплатный)</p>
+                            <p class="contacts-li-text">По данному телефону круглосуточно работает контактный центр.</p>
+                            <p class="contacts-li-text">hotel@whitehotels.ru</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </footer>
     </div>
 </body>
 </html>

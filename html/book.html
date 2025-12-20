@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронирование</title>
+    <link rel="stylesheet" href="../css/normalize.css">
+    <link rel="stylesheet" href="../css/book-style.css">
+</head>
+<body>
+    <div class="container">
+        <form method="post" action="http://localhost/myScripts/test.php">  
+            <div class="form-date-container" id="content-form-date">  
+                <p class="form-p"><label class="form-label-date">Дата заезда </label><input class="input-date" type="date" id="date-in" name="date-in" required></p>
+                <p class="form-p"><label class="form-label-date">Дата выезда </label><input class="input-date" type="date" id="date-out" name="date-out" required></p>
+                <!-- <p class="form-p"><label class="form-label-date">Количество гостей </label><input class="input-number" type="number" min="1" max="8" id="count-pers"></p> -->
+                <p class="form-p"><button class="form-submit form-btn" id="form-btn-check">Выбрать номер</button></p> 
+            </div>
+
+            <div class="numbers-check-container" id="content-numbers">
+                <ul class="numbers-ul">
+                    <li class="numbers-li" id="1">
+                        <img src="../картинки/номерСтандарт1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Стандарт с большой кроватью</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 1 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">23 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 2</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>                            
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button class="numbers-li-link" id="1">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="numbers-li" id="2">
+                        <img src="../картинки/номерСтандарт1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Стандарт с большой кроватью</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 2 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">23 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 2</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>                            
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button class="numbers-li-link" id="2">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="numbers-li" id="3">
+                        <img src="../картинки/номерСтандарт1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Стандарт с большой кроватью</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 3 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">23 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 2</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>                            
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button class="numbers-li-link" id="3">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="numbers-li" id="4">
+                        <img src="../картинки/СтандартКровати1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Стандарт с двумя раздельными кроватями</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 1 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">23 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 2</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>                            
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="4">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="numbers-li" id="5">
+                        <img src="../картинки/СтандартКровати1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Стандарт с двумя раздельными кроватями</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 2 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">23 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 2</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>                            
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="5">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="numbers-li" id="6">
+                        <img src="../картинки/СтандартКровати1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Стандарт с двумя раздельными кроватями</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 3 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">23 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 2</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>                            
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="6">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="numbers-li" id="7">
+                        <img src="../картинки/Стандарт3-местный1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Стандарт 3-местный с двухъярусной кроватью</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 1 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 3</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="7">Выбрать</button>
+                            </div>
+                        </div>
+                    </li> 
+                    <li class="numbers-li" id="8">
+                        <img src="../картинки/Стандарт3-местный1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Стандарт 3-местный с двухъярусной кроватью</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 2 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 3</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="8">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>   
+                    <li class="numbers-li" id="9">
+                        <img src="../картинки/Стандарт3-местный1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Стандарт 3-местный с двухъярусной кроватью</h2>
+                            <h3 class="numbers-li-head2">2 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 3</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="9">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>                          
+                    <li class="numbers-li" id="10">
+                        <img src="../картинки/Стандарт4-местный1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Стандарт 4-местный с двухъярусной кроватьтю</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 1 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 4</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="10">Выбрать</button>
+                            </div>
+                        </div>
+                    </li> 
+                    <li class="numbers-li" id="11">
+                        <img src="../картинки/Стандарт4-местный1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Стандарт 4-местный с двухъярусной кроватьтю</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 2 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 4</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="11">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>    
+                    <li class="numbers-li" id="12">
+                        <img src="../картинки/Стандарт4-местный1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Стандарт 4-местный с двухъярусной кроватьтю</h2>
+                            <h3 class="numbers-li-head2">2 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 4</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="12">Выбрать</button>
+                            </div>
+                        </div>
+                    </li> 
+                    <li class="numbers-li" id="13">
+                        <img src="../картинки/Студия1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Студия</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 1 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 3</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="13">Выбрать</button>
+                            </div>
+                        </div>
+                    </li> 
+                    <li class="numbers-li" id="14">
+                        <img src="../картинки/Студия1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Студия</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 2 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 3</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="14">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>     
+                    <li class="numbers-li" id="15">
+                        <img src="../картинки/Студия1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Студия</h2>
+                            <h3 class="numbers-li-head2">2 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">29 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 3</li>
+                                <li class="numbers-descr-elements-li">Комнат: 1</li>
+                            </ul>
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="15">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>                    
+                    <li class="numbers-li" id="16">
+                        <img src="../картинки/люкс1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Люкс</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 3 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">48 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 4</li>
+                                <li class="numbers-descr-elements-li">Комнат: 2</li>
+                            </ul>
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="16">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="numbers-li" id="17">
+                        <img src="../картинки/люкс1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Люкс</h2>
+                            <h3 class="numbers-li-head2">3 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">48 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 4</li>
+                                <li class="numbers-descr-elements-li">Комнат: 2</li>
+                            </ul>
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="17">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="numbers-li" id="18">
+                        <img src="../картинки/президентЛюкс1.webp" alt="Номер" class="numbers-head-img">
+                        <div class="numbers-li-container">
+                            <h2 class="numbers-li-head">Президентский люкс</h2>
+                            <h3 class="numbers-li-head2">С видом на море, 3 этаж</h3>
+                            <ul class="numbers-descr-elements-ul">
+                                <li class="numbers-descr-elements-li">142 м<sup>2</sup></li>
+                                <li class="numbers-descr-elements-li"><span class="numbers-descr-elements-human">&#128100</span>x 4</li>
+                                <li class="numbers-descr-elements-li">Комнат: 4</li>
+                            </ul>
+                            <div class="numbers-link-container">
+                                <a href="#" class="numbers-li-link">Подробнее</a>
+                                <button href="#" class="numbers-li-link" id="18">Выбрать</button>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="form-info-container" id="form-info-content">    
+                <input type="hidden" name="selected-room-id" id="selected-room-id" value="">
+
+                <p class="form-p"><button class="form-submit form-btn" id="form-btn-change">Выбрать другой номер</button></p>             
+                <p class="form-p"><label class="form-label">Фамилия: </label><input type="text" name="surname" required></p>
+                <p class="form-p"><label class="form-label">Имя: </label><input type="text" name="name" required></p>
+                <p class="form-p"><label class="form-label">Отчество: </label><input type="text" name="patronymic"></p>
+                <p class="form-p"><label class="form-label">Номер телефона: </label><input type="tel" id="tel" placeholder="+7(___)___-__-__" maxlength="16" name="phone" required></p>
+                <script src="https://cdnjs.cloudflare.com/ajax/libs/imask/7.6.1/imask.min.js"></script>
+                <script src="../js/patternTel.js"></script>
+                <p class="form-p-comment">
+                    <label class="form-label">Комментарий: </label><textarea cols="48" name="comments" maxlength="300"></textarea>
+                </p>                
+                <p class="form-p"><input type="submit" class="form-submit" id="btn-submit"></p>                 
+            </div>
+        </form>
+    </div>
+    <script src="../js/book.js"></script>
+    
+    <script>
+        
+    </script>
+</body>
+</html>
