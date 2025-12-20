@@ -253,35 +253,32 @@
     {
         margin-right: 50px;
     }    
-}
 
-@media (max-width: 420px)
-{
-    .header-container
+    /* .header-container
     {
         min-width: 300px;
         flex-direction: column;
-    }
+    } */
 
-    .header-logo
+    /* .header-logo
     {
         height: 100px;
         min-width: 300px;
-    }
+    } */
 
     .header-nav-btn 
     {  
         padding-left: 70px; 
     }
 
-    .header-btn
+    /* .header-btn
     {
         width: 100px;
         height: 50px;
         font-size: 12px;
-    }
+    } */
 
-    .section-img
+    /* .section-img
     {
         background-size: 300px 300px;
     }
@@ -291,9 +288,8 @@
         width: 280px;
         font-size: 20px;
         left: 40px;
-    }
+    } */
 }
-
 
 
 .section-img
@@ -388,16 +384,13 @@
         width: 430px;
         background-size: 430px 500px;
     }
-}
-
-@media (max-width: 420px)
-{
+/* 
     .section-img
     {
         min-height: 300px;
         background-size: 300px 300px;
         border-radius: 20px;
-    }
+    } */
 
     .section-text
     {
@@ -406,12 +399,13 @@
         left: 40px;
     }
 
-    .body-container
+    /* .body-container
     {
-        max-width: 320px;
+        min-width: 100%;
+        max-width: 100%;
         margin: 0 auto;
         padding: 20px;
-    }
+    } */
 }
 
 
@@ -516,7 +510,7 @@
 {
     .container-about-hotel
     {
-        width: 300px;
+        min-width: 420px;
         gap: 20px;
         /* justify-content: space-between; */
     }
@@ -529,7 +523,7 @@
 
     .descr-text-about-hotel
     {
-        width: 100px;
+        min-width: 100px;
         font-size: 12px;
     }
 
@@ -829,13 +823,13 @@
 {
     .numbers-li
     {
-        width: 260px;
+        width: 300px;
        
     }
 
     .numbers-li-container
     {
-        width: 260px;
+        width: 300px;
         min-height: 380px;
         padding: 15px;
         padding-top: 0;
@@ -870,7 +864,7 @@
     }
 
     .next {
-        right: -5px;
+        right: -20px;
     }
 }
 
