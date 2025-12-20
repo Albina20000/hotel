@@ -95,7 +95,6 @@
     color: #6a0254;
     outline:  2px solid #6a0254;
     border-radius: 10px;
-    /* outline-offset: 7px; */
 }
 
 .header-btn:first-child
@@ -257,53 +256,20 @@
         margin-right: 50px;
     }    
 
-    /* .header-container
-    {
-        min-width: 300px;
-        flex-direction: column;
-    } */
-
-    /* .header-logo
-    {
-        height: 100px;
-        min-width: 300px;
-    } */
-
     .header-nav-btn 
     {  
         padding-left: 70px; 
     }
-
-    /* .header-btn
-    {
-        width: 100px;
-        height: 50px;
-        font-size: 12px;
-    } */
-
-    /* .section-img
-    {
-        background-size: 300px 300px;
-    }
-
-    .section-text
-    {
-        width: 280px;
-        font-size: 20px;
-        left: 40px;
-    } */
 }
 
 
 .section-img
 {
-    /* min-width: 1100px; */
     min-height: 600px;
     background-image: url("../картинки/1.jpg");
     background-size: 1170px 600px;
     background-repeat: no-repeat;
     border-radius: 20px;
-    /* padding: 70px; */
     margin-bottom: 70px;
 }
 
@@ -378,29 +344,7 @@
         width: 280px;
         font-size: 23px;
         left: 50px;
-    }
-
-    /* .section-img
-    {
-        width: 430px;
-        background-size: 430px 500px;
-    } */
-/* 
-    .section-img
-    {
-        min-height: 300px;
-        background-size: 300px 300px;
-        border-radius: 20px;
-    } */
-
-    /* .section-text
-    {
-        width: 250px;
-        font-size: 20px;
-        left: 40px;
-    } */
-
-    
+    }    
 }
 
 
@@ -439,14 +383,12 @@
     width: 750px;
     font-size: 20px;
     text-align: justify;
-    /* margin-right: 80px; */
 }
 
 .descr-li-about-hotel
 {
     width: 200px;
     display: flex;
-    /* margin-right: 20px; */
 }
 
 .descr-li-svg
@@ -463,7 +405,6 @@
 {
     .descr-about-hotel
     {
-        /* justify-content: none; */
         justify-content: space-evenly;
     }
 }
@@ -504,14 +445,7 @@
     {
         min-width: 600px;
         gap: 30px;
-        /* justify-content: space-between; */
     }
-
-    /* .text-about-hotel
-    {
-        min-width: 220px;
-        font-size: 12px;
-    } */
 
     .descr-text-about-hotel
     {
@@ -527,7 +461,6 @@
 
     .head
     {
-        font-size: 40px;
         text-align: center;
     }
 }
@@ -537,13 +470,6 @@
 {
     margin-bottom: 70px;
 }
-
-/* .numbers-ul
-{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-} */
 
 .numbers-li
 {
@@ -565,11 +491,6 @@
     flex-direction: column;
     justify-content: space-between;
 }
-
-/* .numbers-li:last-child
-{
-    margin: 0;
-} */
 
 .numbers-head-img
 {
@@ -604,7 +525,6 @@
     display: inline-block;
     font-family: 'Segoe UI Symbol', 'Symbola', sans-serif;
     color: goldenrod;
-    /* padding-top: 5px; */
 }
 
 .numbers-descr-text-ul
@@ -667,9 +587,6 @@
     display: flex; /* Размещаем слайды в одну линию */
     justify-content: space-between;
     transition: transform 0.5s ease-in-out; /* Анимация плавного смещения */
-    /* margin: 0;
-    padding: 0;
-    justify-content: center; */
 }
 
 /* Каждый отдельный слайд */
@@ -813,6 +730,11 @@
 
 @media (max-width: 600px)
 {
+    .numbers-slider-container
+    {
+        padding-left: 100px;
+    }
+
     .numbers-li
     {
         min-width: 600px;
@@ -821,8 +743,8 @@
 
     .numbers-li-container
     {
-        min-width: 400px;
-        min-height: 410px;
+        min-width: 490px;
+        height: 470px;
         padding: 15px;
         padding-top: 0;
     }
@@ -842,8 +764,8 @@
 
     .numbers-descr-text-li
     {
-        min-width: 200px;
-        font-size: 20px;
+        width: 290px;
+        font-size: 17px;
     }
 
     .prev, .next 
@@ -852,7 +774,7 @@
     }
 
     .prev {
-        left: -35px;
+        left: 65px;
     }
 
     .next {
@@ -877,15 +799,9 @@
 .offers-li
 {
     min-width: 360px;
-    /* margin-bottom: 25px; */
     background-color: white;
     border-radius: 15px;
 }
-
-/* .offers-li:nth-last-child(-n+3)
-{
-    margin: 0;
-} */
 
 .offers-img
 {
@@ -923,14 +839,25 @@
 
 @media (max-width: 600px)
 {
+    .offers-li
+    {
+        min-width: 600px;
+    }
+
+    .offers-text-container
+    {
+        padding: 45px;
+        padding-top: 30px;
+    }
+
     .offers-text-header
     {
-        font-size: 25px;
+        font-size: 30px;
     }
 
     .offers-text-descr1
     {
-        font-size: 20px;
+        font-size: 25px;
     }
 
     .offers-text-descr2
@@ -971,7 +898,6 @@
     background: none;
     background-color: white;
     line-height: 20px;
-    /* align-items: center; */
 }
 
 .survice-btn:hover
@@ -1014,13 +940,7 @@
 .smart-tourism-ul
 {    
     list-style: none;
-    /* margin-right: 30px; */
 }
-
-/* .smart-tourism-ul:last-child
-{
-    margin-right: 0;
-} */
 
 .smart-tourism-text
 {
@@ -1073,8 +993,6 @@
     align-items: center; 
     text-align: center;  
     padding: 12px;
-    /* padding-left: 10px; */
-    /* padding-right: 12px; */
     margin: 0;
 }
 
@@ -1095,35 +1013,36 @@
 {
     .survice-ul
     {
+        min-width: 600px;
         flex-wrap: wrap;
         gap: 15px;
     }
 
     .survice-btn
     {
-        width: 150px;
-        height: 40px;
-        font-size: 15px;
-        line-height: 10px;
+        width: 180px;
+        height: 50px;
+        font-size: 20px;
+        line-height: 15px;
     }
 
     .survice-container-descr
     {
-        max-width: 400px;
+        max-width: 600px;
         min-width: 300px;
         flex-direction: column;
     }
 
     .survice-img
     {
-        min-width: 400px;
+        min-width: 600px;
         min-height: 150px;
         margin-bottom: 15px;
     }
 
     .survice-container-text p
     {
-        font-size: 16px;
+        font-size: 18px;
         margin-bottom: 5px;
     }
 
@@ -1134,12 +1053,12 @@
 
     .smart-tourism-h
     {
-        font-size: 16px;
+        font-size: 18px;
     }
 
     .smart-tourism-text
     {
-        font-size: 16px;
+        font-size: 18px;
     }
 
     .smart-tourism-p
@@ -1149,8 +1068,7 @@
 
     .smart-tourism-ul li
     {
-        width: 200px;
-        /* list-style: circle; */
+        width: 250px;
     }
 
     .survice-container-text-children p
@@ -1206,15 +1124,20 @@
 
 @media (max-width: 600px) 
 {
+    .contacts-container
+    {
+        min-width: 600px;
+    }
+
     .contacts-ul
     {
-        min-height: 250px;
+        min-height: 350px;
     }
 
     .contacts-li-text
     {
-        max-width: 400px;
+        max-width: 500px;
         min-width: 280px;
-        font-size: 17px;
+        font-size: 20px;
     }
 }
