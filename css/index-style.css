@@ -223,20 +223,24 @@
     {
         display: none;
     }
-}
 
-@media (max-width: 430px)
-{
+    .body-container
+    {
+        min-width: 500px;
+        /* max-width: 100%; */
+        padding: 30px;
+    }
+
     .header-container
     {
-        min-width: 430px;
+        min-width: 500px;
         flex-direction: column;
     }
 
     .header-logo
     {
         height: 100px;
-        min-width: 430px;
+        min-width: 500px;
         border-top-right-radius: 20px;
         border-top-left-radius: 20px;
         border-bottom-left-radius: 0;
@@ -366,6 +370,7 @@
 {
     .section-img
     {
+        min-width: 500px;
         background-size: 500px 500px;
     }
 
@@ -375,15 +380,12 @@
         font-size: 23px;
         left: 50px;
     }
-}
 
-@media (max-width: 430px)
-{
-    .section-img
+    /* .section-img
     {
         width: 430px;
         background-size: 430px 500px;
-    }
+    } */
 /* 
     .section-img
     {
@@ -392,20 +394,14 @@
         border-radius: 20px;
     } */
 
-    .section-text
+    /* .section-text
     {
         width: 250px;
         font-size: 20px;
         left: 40px;
-    }
-
-    /* .body-container
-    {
-        min-width: 100%;
-        max-width: 100%;
-        margin: 0 auto;
-        padding: 20px;
     } */
+
+    
 }
 
 
@@ -506,18 +502,18 @@
     }
 }
 
-@media (max-width: 420px)
+@media (max-width: 500px)
 {
     .container-about-hotel
     {
-        min-width: 420px;
+        min-width: 500px;
         gap: 20px;
         /* justify-content: space-between; */
     }
 
     .text-about-hotel
     {
-        min-width: 140px;
+        min-width: 220px;
         font-size: 12px;
     }
 
@@ -819,17 +815,17 @@
     }
 }
 
-@media (max-width: 420px)
+@media (max-width: 500px)
 {
     .numbers-li
     {
-        width: 300px;
+        min-width: 400px;
        
     }
 
     .numbers-li-container
     {
-        width: 300px;
+        min-width: 300px;
         min-height: 380px;
         padding: 15px;
         padding-top: 0;
@@ -837,21 +833,21 @@
 
     .numbers-li-head
     {
-        width: 240px;
-        font-size: 14px;
+        min-width: 240px;
+        font-size: 16px;
     }
 
     .numbers-descr-elements-ul
     {
-        font-size: 14px;
-        width: 180px;
+        font-size: 15px;
+        min-width: 180px;
         justify-content: space-around;
     }
 
     .numbers-descr-text-li
     {
-        width: 180px;
-        font-size: 12px;
+        min-width: 180px;
+        font-size: 14px;
     }
 
     .prev, .next 
@@ -884,7 +880,7 @@
 
 .offers-li
 {
-    width: 360px;
+    min-width: 360px;
     /* margin-bottom: 25px; */
     background-color: white;
     border-radius: 15px;
@@ -929,7 +925,7 @@
     font-style: italic;
 }
 
-@media (max-width: 420px)
+@media (max-width: 500px)
 {
     .offers-text-header
     {
@@ -1099,7 +1095,7 @@
     display: none;
 }
 
-@media (max-width: 420px)
+@media (max-width: 500px)
 {
     .survice-ul
     {
@@ -1109,7 +1105,7 @@
 
     .survice-btn
     {
-        width: 80px;
+        width: 100px;
         height: 40px;
         font-size: 12px;
         line-height: 10px;
@@ -1117,20 +1113,21 @@
 
     .survice-container-descr
     {
-        width: 280px;
+        max-width: 400px;
+        min-width: 300px;
         flex-direction: column;
     }
 
     .survice-img
     {
-        width: 280px;
-        height: 150px;
+        min-width: 400px;
+        min-height: 150px;
         margin-bottom: 15px;
     }
 
     .survice-container-text p
     {
-        font-size: 11px;
+        font-size: 13px;
         margin-bottom: 5px;
     }
 
@@ -1141,12 +1138,12 @@
 
     .smart-tourism-h
     {
-        font-size: 11px;
+        font-size: 13px;
     }
 
     .smart-tourism-text
     {
-        font-size: 10px;
+        font-size: 12px;
     }
 
     .smart-tourism-p
@@ -1211,16 +1208,17 @@
     font-size: 21px;
 }
 
-@media (max-width: 420px) 
+@media (max-width: 500px) 
 {
     .contacts-ul
     {
-        height: 250px;
+        min-height: 250px;
     }
 
     .contacts-li-text
     {
-        width: 190px;
-        font-size: 12px;
+        max-width: 300px;
+        min-width: 280px;
+        font-size: 14px;
     }
 }
