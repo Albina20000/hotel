@@ -6,7 +6,6 @@
 .body-container
 {
     max-width: 1250px;
-    margin: 0 auto;
     padding: 45px;
 }
 
@@ -217,7 +216,7 @@
     }
 }
 
-@media (max-width: 500px)
+@media (max-width: 600px)
 {
     .header-nav-link
     {
@@ -226,21 +225,21 @@
 
     .body-container
     {
-        min-width: 500px;
-        /* max-width: 100%; */
-        padding: 30px;
+        min-width: 600px;
+        padding-left: 60px;
+        padding-right: 60px;
     }
 
     .header-container
     {
-        min-width: 500px;
+        min-width: 600px;
         flex-direction: column;
     }
 
     .header-logo
     {
         height: 100px;
-        min-width: 500px;
+        min-width: 600px;
         border-top-right-radius: 20px;
         border-top-left-radius: 20px;
         border-bottom-left-radius: 0;
@@ -366,12 +365,12 @@
     }
 }
 
-@media (max-width: 500px)
+@media (max-width: 600px)
 {
     .section-img
     {
-        min-width: 500px;
-        background-size: 500px 500px;
+        min-width: 600px;
+        background-size: 600px 600px;
     }
 
     .section-text
@@ -498,29 +497,26 @@
     .text-about-hotel
     {
         width: 400px;
-        font-size: 20px;
+        font-size: 18px;
     }
-}
 
-@media (max-width: 500px)
-{
     .container-about-hotel
     {
-        min-width: 500px;
-        gap: 20px;
+        min-width: 600px;
+        gap: 30px;
         /* justify-content: space-between; */
     }
 
-    .text-about-hotel
+    /* .text-about-hotel
     {
         min-width: 220px;
         font-size: 12px;
-    }
+    } */
 
     .descr-text-about-hotel
     {
         min-width: 100px;
-        font-size: 12px;
+        font-size: 14px;
     }
 
     .descr-li-svg
@@ -531,7 +527,7 @@
 
     .head
     {
-        font-size: 30px;
+        font-size: 40px;
         text-align: center;
     }
 }
@@ -815,52 +811,52 @@
     }
 }
 
-@media (max-width: 500px)
+@media (max-width: 600px)
 {
     .numbers-li
     {
-        min-width: 400px;
+        min-width: 600px;
        
     }
 
     .numbers-li-container
     {
-        min-width: 300px;
-        min-height: 380px;
+        min-width: 400px;
+        min-height: 410px;
         padding: 15px;
         padding-top: 0;
     }
 
     .numbers-li-head
     {
-        min-width: 240px;
-        font-size: 16px;
+        min-width: 300px;
+        font-size: 25px;
     }
 
     .numbers-descr-elements-ul
     {
-        font-size: 15px;
-        min-width: 180px;
+        font-size: 20px;
+        min-width: 200px;
         justify-content: space-around;
     }
 
     .numbers-descr-text-li
     {
-        min-width: 180px;
-        font-size: 14px;
+        min-width: 200px;
+        font-size: 20px;
     }
 
     .prev, .next 
     {
-        font-size: 5px;
+        font-size: 15px;
     }
 
     .prev {
-        left: -25px;
+        left: -35px;
     }
 
     .next {
-        right: -20px;
+        right: -35px;
     }
 }
 
@@ -925,21 +921,21 @@
     font-style: italic;
 }
 
-@media (max-width: 500px)
+@media (max-width: 600px)
 {
     .offers-text-header
     {
-        font-size: 18px;
+        font-size: 25px;
     }
 
     .offers-text-descr1
     {
-        font-size: 15px;
+        font-size: 20px;
     }
 
     .offers-text-descr2
     {
-        font-size: 12px;
+        font-size: 20px;
         line-height: 12px;
         font-style: italic;
     }
@@ -1095,19 +1091,19 @@
     display: none;
 }
 
-@media (max-width: 500px)
+@media (max-width: 600px)
 {
     .survice-ul
     {
         flex-wrap: wrap;
-        gap: 10px;
+        gap: 15px;
     }
 
     .survice-btn
     {
-        width: 100px;
+        width: 150px;
         height: 40px;
-        font-size: 12px;
+        font-size: 15px;
         line-height: 10px;
     }
 
@@ -1127,7 +1123,7 @@
 
     .survice-container-text p
     {
-        font-size: 13px;
+        font-size: 16px;
         margin-bottom: 5px;
     }
 
@@ -1138,12 +1134,12 @@
 
     .smart-tourism-h
     {
-        font-size: 13px;
+        font-size: 16px;
     }
 
     .smart-tourism-text
     {
-        font-size: 12px;
+        font-size: 16px;
     }
 
     .smart-tourism-p
@@ -1153,7 +1149,7 @@
 
     .smart-tourism-ul li
     {
-        width: 130px;
+        width: 200px;
         /* list-style: circle; */
     }
 
@@ -1166,7 +1162,7 @@
     {
         width: 100px;
         height: 20px;
-        font-size: 11px;
+        font-size: 16px;
         position: relative;
         left: 150px;
     }
@@ -1182,7 +1178,7 @@
 
 .contacts-ul
 {
-    width: 700px;
+    min-width: 700px;
     height: 300px;
     display: flex;
     flex-direction: column;
@@ -1208,7 +1204,7 @@
     font-size: 21px;
 }
 
-@media (max-width: 500px) 
+@media (max-width: 600px) 
 {
     .contacts-ul
     {
@@ -1217,8 +1213,8 @@
 
     .contacts-li-text
     {
-        max-width: 300px;
+        max-width: 400px;
         min-width: 280px;
-        font-size: 14px;
+        font-size: 17px;
     }
 }
