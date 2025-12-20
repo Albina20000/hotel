@@ -255,7 +255,7 @@
     }    
 }
 
-@media (max-width: 320px)
+@media (max-width: 420px)
 {
     .header-container
     {
@@ -390,7 +390,7 @@
     }
 }
 
-@media (max-width: 320px)
+@media (max-width: 420px)
 {
     .section-img
     {
@@ -512,7 +512,7 @@
     }
 }
 
-@media (max-width: 320px)
+@media (max-width: 420px)
 {
     .container-about-hotel
     {
@@ -825,7 +825,7 @@
     }
 }
 
-@media (max-width: 320px)
+@media (max-width: 420px)
 {
     .numbers-li
     {
@@ -935,7 +935,7 @@
     font-style: italic;
 }
 
-@media (max-width: 320px)
+@media (max-width: 420px)
 {
     .offers-text-header
     {
@@ -1105,7 +1105,7 @@
     display: none;
 }
 
-@media (max-width: 320px)
+@media (max-width: 420px)
 {
     .survice-ul
     {
@@ -1217,7 +1217,7 @@
     font-size: 21px;
 }
 
-@media (max-width: 320px) 
+@media (max-width: 420px) 
 {
     .contacts-ul
     {
